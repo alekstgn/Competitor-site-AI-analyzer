@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-анализатор конкурентов</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 AI-анализатор конкурентов</h1>
+            <p class="subtitle">Персональный анализ рынка с помощью искусственного интеллекта</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-button active" data-tab="text">📝 Анализ текста</button>
+            <button class="tab-button" data-tab="image">🖼️ Анализ изображения</button>
+            <button class="tab-button" data-tab="parse">🌐 Парсинг сайта</button>
+            <button class="tab-button" data-tab="history">📊 История</button>
+        </nav>
+
+        <!-- Вкладка анализа текста -->
+        <div class="tab-content active" id="text-tab">
+            <div class="card">
+                <h2>Анализ текста конкурента</h2>
+                <form id="text-form">
+                    <div class="form-group">
+                        <label for="competitor-name-text">Название конкурента (опционально):</label>
+                        <input type="text" id="competitor-name-text" placeholder="Например: Компания X">
+                    </div>
+                    <div class="form-group">
+                        <label for="text-input">Текст для анализа:</label>
+                        <textarea id="text-input" rows="10" placeholder="Вставьте текст конкурента для анализа..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Анализировать</button>
+                </form>
+                <div id="text-result" class="result"></div>
+            </div>
+        </div>
+
+        <!-- Вкладка анализа изображения -->
+        <div class="tab-content" id="image-tab">
+            <div class="card">
+                <h2>Анализ изображения (дизайн/лендинг)</h2>
+                <form id="image-form">
+                    <div class="form-group">
+                        <label for="competitor-name-image">Название конкурента (опционально):</label>
+                        <input type="text" id="competitor-name-image" placeholder="Например: Компания X">
+                    </div>
+                    <div class="form-group">
+                        <label for="image-url">URL изображения:</label>
+                        <input type="url" id="image-url" placeholder="https://example.com/image.jpg">
+                    </div>
+                    <div class="form-group">
+                        <label>Или загрузите файл:</label>
+                        <input type="file" id="image-file" accept="image/*">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Анализировать</button>
+                </form>
+                <div id="image-result" class="result"></div>
+            </div>
+        </div>
+
+        <!-- Вкладка парсинга сайта -->
+        <div class="tab-content" id="parse-tab">
+            <div class="card">
+                <h2>Парсинг и анализ сайта конкурента</h2>
+                <form id="parse-form">
+                    <div class="form-group">
+                        <label for="competitor-name-parse">Название конкурента (опционально):</label>
+                        <input type="text" id="competitor-name-parse" placeholder="Например: Компания X">
+                    </div>
+                    <div class="form-group">
+                        <label for="parse-url">URL сайта:</label>
+                        <input type="url" id="parse-url" placeholder="https://example.com" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Парсить и анализировать</button>
+                </form>
+                <div id="parse-result" class="result"></div>
+            </div>
+        </div>
+
+        <!-- Вкладка истории -->
+        <div class="tab-content" id="history-tab">
+            <div class="card">
+                <h2>История запросов</h2>
+                <div class="history-controls">
+                    <button id="refresh-history" class="btn btn-secondary">Обновить</button>
+                    <button id="clear-history" class="btn btn-danger">Очистить историю</button>
+                </div>
+                <div id="history-result" class="result"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,15 @@
+# Эта папка используется для хранения данных конкурентов
+# Добавьте сюда PDF-отчеты, изображения лендингов или скриншоты
+
+# Список конкурентов для анализа:
+# 1. Motionlab (https://motionlab.me) - Студия моушена
+# 2. Bureau Gorbunov (https://bureau.ru) - Дизайн-агентство
+# 3. Depot (https://depot.wpf.is) - Дизайн-студия
+# 4. Sber Design (https://www.sberdesign.ru) - Корпоративный дизайн
+
+# Для создания скриншотов запустите:
+# python scripts/capture_screenshots.py
+# или
+# scripts/capture_screenshots.bat (Windows)
+# scripts/capture_screenshots.sh (Linux/Mac)
+
